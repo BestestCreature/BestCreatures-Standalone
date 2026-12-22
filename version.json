@@ -1,0 +1,19 @@
+{
+  "version": "7.70.16",
+  "build": "2026-12-22-dondototonika-free-unlimited",
+  "environment": "production",
+  "architecture": "shared-bookmarklet-runtime",
+  "runtimeSource": "bajsas-lite.js",
+  "obfuscated": true,
+  "backend": "https://hditjzivrzcmiezuereq.supabase.co",
+  "assets": {
+    "app": "app.7.70.16.be0e4c689f97.js",
+    "runtime": "runtime.7.70.16.18f2eeb2236e.js",
+    "styles": "styles.css",
+    "oauth": "oauth/index.html",
+    "oauthScript": "oauth/oauth.js",
+    "signin": "signin/index.html",
+    "signinScript": "signin/signin.js"
+  },
+  "builtAt": "2026-12-22T18:19:44.681Z"
+}
